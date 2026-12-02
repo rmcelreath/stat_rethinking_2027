@@ -66,19 +66,19 @@ There is a set of recorded lectures from 2026 that might also be of use, either 
 | 03 | 22 January | Beginner    | Geocentric Models | Chapter 4
 |    |            | Experienced | Correlated Features | Chapter 13 
 | 04 | 29 January | Beginner    | Categories & Curves | Chapter 4
-|    |            | Experienced | Social Networks | Chapter 14 
+|    |            | Experienced | Group-level Confounds |  
 | 05 | 5 February | Beginner    | Elemental Confounds | Chapter 5
-|    |            | Experienced | Gaussian Processes | Chapter 14 
+|    |            | Experienced | Social Networks | Chapter 14
 | 06 | 12 February | Beginner   | Good and Bad Controls | Chapter 6
-|    |             | Experienced | Measurement Error | Chapter 15 
+|    |             | Experienced | Gaussian Processes | Chapter 14 
 | 07 | 19 February | Beginner    | Overfitting | Chapter 7
-|    |             | Experienced | Missing Data | Chapter 15 
+|    |             | Experienced | Measurement Error | Chapter 15 
 | 08 | 26 February | Beginner    | Markov chain Monte Carlo | Chapters 9 & 10
-|    |             | Experienced | Generalized Linear Madness | Chapter 16 
+|    |             | Experienced | Missing Data | Chapter 15 
 | 09 | 5 March    | Beginner    | Modeling Events | Chapters 10 & 11
-|    |            | Experienced | Hidden Markov Models | 
+|    |            | Experienced | Generalized Linear Madness | Chapter 16
 | 10 | 12 March   | Beginner    | Multilevel Models | Chapter 12 
-|    |            | Experienced | Confounds and Sensitivity Analysis | 
+|    |            | Experienced | Hidden Markov Models | 
 
 # Coding
 
