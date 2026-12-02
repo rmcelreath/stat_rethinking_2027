@@ -59,26 +59,26 @@ There is a set of recorded lectures from 2026 that might also be of use, either 
 
 | Week ## | Meeting date | Section | Topic | Reading |
 | ------- | ----------- | ---------- | ------------------------- | ------------|
-| 01 | 8 January | Beginner | Introduction | Chapters 1 & 2 
-|    |           | Experienced | Multilevel Models | Chapter 12 
-| 02 | 15 January | Beginner | Garden of Forking Data | Chapters 2 & 3
+| 01 | 8 January  | Beginner    | Introduction | Chapters 1 & 2 
+|    |            | Experienced | Multilevel Models | Chapter 12 
+| 02 | 15 January | Beginner    | Garden of Forking Data | Chapters 2 & 3
 |    |            | Experienced | Adventures in Covariance | Chapter 13 
-| 03 | 22 January | Beginner | Geocentric Models | Chapter 4
+| 03 | 22 January | Beginner    | Geocentric Models | Chapter 4
 |    |            | Experienced | Correlated Features | Chapter 13 
-| 04 | 29 January | Beginner | Categories & Curves | Chapter 4
+| 04 | 29 January | Beginner    | Categories & Curves | Chapter 4
 |    |            | Experienced | Social Networks | Chapter 14 
-| 05 | 5 February | Beginner | Elemental Confounds | Chapter 5
+| 05 | 5 February | Beginner    | Elemental Confounds | Chapter 5
 |    |            | Experienced | Gaussian Processes | Chapter 14 
-| 06 | 12 February | Beginner | Good and Bad Controls | Chapter 6
+| 06 | 12 February | Beginner   | Good and Bad Controls | Chapter 6
 |    |             | Experienced | Measurement Error | Chapter 15 
-| 07 | 19 February | Beginner | Overfitting | Chapter 7
+| 07 | 19 February | Beginner    | Overfitting | Chapter 7
 |    |             | Experienced | Missing Data | Chapter 15 
-| 08 | 26 February | Beginner | Markov chain Monte Carlo | Chapters 9 & 10
+| 08 | 26 February | Beginner    | Markov chain Monte Carlo | Chapters 9 & 10
 |    |             | Experienced | Generalized Linear Madness | Chapter 16 
-| 09 | 5 March | Beginner | Modeling Events | Chapters 10 & 11
-|    |         | Experienced | Special Topic - Students' Choice! | 
-| 10 | 12 March | Beginner | Multilevel Models | Chapter 12 
-|    |          | Experienced | Special Topic - Students' Choice! | 
+| 09 | 5 March    | Beginner    | Modeling Events | Chapters 10 & 11
+|    |            | Experienced | Hidden Markov Models | 
+| 10 | 12 March   | Beginner    | Multilevel Models | Chapter 12 
+|    |            | Experienced | Confounds and Sensitivity Analysis | 
 
 # Coding
 
