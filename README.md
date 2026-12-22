@@ -5,7 +5,7 @@ Instructor: Richard McElreath
 
 Location: MPI-EVA 2nd floor lecture hall (the big one)
 
-Dates: 8 January to 13 March 2026
+Dates: 8 January to 13 March 2027
 
 Beginner section: Fridays 10am-11am
 
